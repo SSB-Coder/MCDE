@@ -61,7 +61,7 @@ This project uses PyInstaller to create a standalone executable (.exe) file that
 
 2. **Navigate to the project directory**:
    ```bash
-   cd "c:\Users\shash\OneDrive\ドキュメント\Projects\MCDE"
+   cd "file-path-to-repo"
    ```
 
 3. **Build the executable**:
